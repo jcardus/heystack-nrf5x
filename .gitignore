@@ -6,3 +6,5 @@
 ram.bin
 _build/
 
+
+.DS_Store
